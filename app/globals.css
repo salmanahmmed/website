@@ -1,0 +1,26 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  color-scheme: light;
+}
+
+body {
+  @apply min-h-screen bg-gradient-to-br from-violet-100 via-blue-50 to-sky-100 text-slate-900 font-sans antialiased;
+}
+
+.glass {
+  @apply bg-white/60 backdrop-blur-xl border border-white/50 shadow-soft;
+}
+
+.reveal {
+  opacity: 0;
+  transform: translateY(18px);
+  transition: all 700ms ease;
+}
+
+.reveal-visible {
+  opacity: 1;
+  transform: translateY(0);
+}
